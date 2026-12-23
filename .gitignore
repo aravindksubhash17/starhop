@@ -1,0 +1,8 @@
+dist/
+node_modules/
+.env
+.env.*
+.wrangler/
+*.log
+.DS_Store
+Thumbs.db

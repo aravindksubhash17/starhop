@@ -30,4 +30,3 @@ The local server listens on this computer only. To test rooms locally, open two 
 - `npm test` builds the game and exercises the room API, including joining, player selection, synchronized starts and rematches.
 - `src/` contains the game loop, artwork code, controls, cat picker and race logic. The background images and generation notes live in `assets/`.
 - `server/worker.js` handles rooms and serves the bundled page. For Worker hosting, bind a D1 database as `DB` and apply the schema in `drizzle/`. The local server uses the same SQL with Node's SQLite module.
-
